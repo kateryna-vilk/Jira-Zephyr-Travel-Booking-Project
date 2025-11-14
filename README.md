@@ -3,6 +3,8 @@
 
 This is a complete QA Case Study for the "Agile Travel" flight booking application.
 
+The application under test was the "Agile Travel" website: https://travel.agileway.net/login
+
 The project demonstrates the setup and execution of a full testing process using an industry-standard Atlassian toolset. The goal was to perform a full regression test to find critical bugs before release.
 
 ## Tools Used
